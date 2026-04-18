@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+class Calculator{
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter the  how many integer numbers:");
+    int n= sc.nextInt();
+    for(int i=0;i<n;i++){
+         System.out.println("Enter the integer numbers:");
+         int num[i]=sc.nextInt();
+    }
+    System.out.println("Enter the  how many double numbers:");
+    int n= sc.nextInt();
+    for(int i=0;i<n;i++){
+         System.out.println("Enter the integer numbers:");
+         int nums[i]=sc.nextdouble();
+    }
+
+    void calculate(int )
+    
+}
